@@ -1,0 +1,16 @@
+<div class="container">
+
+  <h2>Stack Trace Visualizer</h2>
+
+  <textarea [(ngModel)]="input" placeholder="Paste stack trace here..."></textarea>
+
+  <button (click)="parse()">Visualize</button>
+
+  <div class="output" *ngIf="root">
+    <div *ngFor="let line of print(root)">
+      {{ line }}
+    </div>
+  </div>
+
+</div>
+
